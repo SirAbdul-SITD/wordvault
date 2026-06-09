@@ -1,0 +1,113 @@
+# ═══════════════════════════════════════
+#  WORDVAULT — GOOGLE PLAY STORE LISTING
+#  Bundle ID: com.wordvault.puzzle
+# ═══════════════════════════════════════
+
+APP TITLE (50 chars max)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WordVault: Word Scramble Puzzle Game
+
+SHORT DESCRIPTION (80 chars max)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Crack scrambled words, open the vault & collect treasures!
+
+LONG DESCRIPTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🏆 WordVault — Crack the Code. Claim the Treasure.
+
+Every scrambled word is a locked vault. Unscramble it and claim your reward. WordVault combines the thrill of word puzzles with the satisfaction of an adventure.
+
+─────────────────────────────────────
+🎮 THREE EPIC MODES
+─────────────────────────────────────
+
+🧩 CLASSIC VAULT — Choose your category and crack 100 scrambled words per session. Earn stars and gold coins with every solve.
+
+⛓ CHAIN QUEST — Each word you solve must begin where the last one ended. One wrong answer costs a life. How deep can you go?
+
+⚡ BLITZ RAID — 60 seconds to crack as many vaults as possible. Build streaks and freeze the clock with power-ups.
+
+─────────────────────────────────────
+🏆 KEY FEATURES
+─────────────────────────────────────
+✅ 3,000+ words across 21 categories
+✅ Warm parchment adventure theme
+✅ Blast Tiles — massive bonus multipliers
+✅ Streak combos with escalating rewards
+✅ Hint & Shuffle power-ups
+✅ Coin & star collection system
+✅ Fully offline — play anywhere
+✅ No ads, completely free
+
+─────────────────────────────────────
+📚 21 WORD CATEGORIES
+─────────────────────────────────────
+Animals · Food · Sports · Science · Countries · Nature · Technology
+Emotions · Music · Travel · Movies · Mythology · Space · History
+Cooking · Fashion · Art · Body · Weather · Equipment · Professions
+
+Open the vault. Master the words. Claim the treasure. 🏆
+
+CATEGORY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Games > Word
+
+CONTENT RATING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Everyone (E) — IARC: 3+ / Everyone
+No violence, no mature content, no purchases.
+
+TAGS / KEYWORDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+word game, anagram, word scramble, word puzzle, brain game, vocabulary,
+spelling, letter game, offline game, free word game, family game,
+educational, wordle, scrabble, crossword, word challenge
+
+PRICING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Free · No in-app purchases · No ads · No subscriptions
+
+CONTACT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Email:       support@wordvault.app
+Website:     https://wordvault.app
+Privacy URL: https://wordvault.app/privacy
+
+WHAT'S NEW (First release)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎉 Welcome to WordVault v1.0!
+
+• 3 game modes: Classic, Chain & Blitz
+• 3,000+ words across 21 categories
+• Blast tiles, streak combos & coin system
+• Star ratings, hints & shuffle power-ups
+• Background music & sound effects
+• Fully offline — no internet needed
+
+Thanks for playing! Leave a review if you love it ⭐⭐⭐⭐⭐
+
+DATA SAFETY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Data collected: None
+Data shared: None
+All progress stored locally on device only.
+Committed to Play Families Policy: YES
+
+PERMISSIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERNET — Flutter compatibility; no data transmitted
+VIBRATE  — Haptic feedback on correct/wrong answers
+
+GRAPHIC ASSETS CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ icon.png         — 512×512px (in assets/images/)
+✅ feature_image.png — 1024×500px (in assets/images/)
+✅ privacy_policy.html — host and paste URL in Play Console
+☐  Screenshots      — Capture at least 2 from device
+
+BUNDLE DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Package: com.wordvault.puzzle
+Version: 1.0.0 (code 1)
+Min SDK: 21 (Android 5.0)
+Target:  34 (Android 14)
